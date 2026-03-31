@@ -1,0 +1,13 @@
+Check camera
+
+---set up .venv
+mkdir -p ~/ecoclassifier/demo
+cd ~/ecoclassifier
+python3 -m venv .venv --system-site-packages
+source .venv/bin/activate
+pip install RPi.GPIO
+
+--------necessaries
+sudo apt update
+sudo apt install -y python3-picamera2
+
